@@ -8,6 +8,8 @@ Sallerk supplied the five-point construction, narrowed the five-point search to 
 
 [Read the preprint (PDF)](note.pdf) · [Verification instructions and dependencies](verification/README.md)
 
+Cite version 1.0.0 using [DOI 10.5281/zenodo.24939294](https://doi.org/10.5281/zenodo.24939294). [All versions](https://doi.org/10.5281/zenodo.24939293)
+
 ## Reproduce the short check
 
 With Python 3.11, run from the repository root:

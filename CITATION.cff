@@ -11,6 +11,7 @@ version: "1.0.0"
 date-released: "2026-12-07"
 repository-code: "https://github.com/CraigVG/erdos-831-general-position-circles"
 license: MIT
+doi: "10.5281/zenodo.24939294"
 preferred-citation:
   type: unpublished
   title: "Small values of the minimum number of distinct circumradii"
@@ -20,3 +21,4 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0002-7714-2210"
   year: 2026
   version: "1.0.0"
+  doi: "10.5281/zenodo.24939294"
