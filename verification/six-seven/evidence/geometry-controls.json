@@ -1,0 +1,18 @@
+{
+  "rational_point_sets": 17,
+  "ordered_larger_or_equal_comparisons": 6940,
+  "equal_radius_comparisons": 80,
+  "right_angle_observations": 88,
+  "ranked_witness_controls": [
+    {
+      "word": "22003111143111142233",
+      "order": "01234",
+      "result": "sat"
+    },
+    {
+      "word": "46534536473623136543217632733160000",
+      "order": "01234567",
+      "result": "sat"
+    }
+  ]
+}

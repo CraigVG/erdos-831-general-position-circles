@@ -1,0 +1,6 @@
+Five points: 17136 named colourings, 2856 partitions, 36 excluded orbits; 4 radii.
+Six-point witness: 5 radii, multiplicities [2, 8, 4, 4, 2].
+Seven-point witness: 8 radii, multiplicities [4, 3, 3, 9, 4, 3, 6, 3].
+Five-point partitions: 99, 212, 168, 62. Six-point join: [125820, 32550, 3766, 30, 0]
+Archived seven-point decisions: 2578120 -> 105213 -> 849 -> 7 -> 0.
+Passed in 8.0 s.

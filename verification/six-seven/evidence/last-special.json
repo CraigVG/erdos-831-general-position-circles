@@ -1,0 +1,29 @@
+{
+  "word": "00133341141122634114112266223353354",
+  "result": "EXCLUDED",
+  "method": "rectangular hyperbola and univariate resultants",
+  "gram_log_rank": 10,
+  "colour_products": [
+    "A",
+    "m**2/A**3",
+    "m**4/A**5",
+    "A**(-3)",
+    "1/(A**3*m**4)",
+    "1/(A**3*m**6)",
+    "1/(A**5*m**10)"
+  ],
+  "minor_factors": [
+    "1/(A**2*m**10)",
+    "1/(A**2*m**5)"
+  ],
+  "rank_polynomials": [
+    "-x**3*y**7 + 2*x**2*y**6 + x**2*(1 - x) - y**5",
+    "-x**3*y + x**2*y**4*(2 - x) + x**2 - y**3"
+  ],
+  "rectangular_polynomials": [
+    "-x**4*y**5 + 2*x**3*y**5 - x**3*y**3 + x**3 + x**2*y**6 - x**2*y**5 + x**2*y**3 - x**2 - x*y**6 - x*y**3 + y**3",
+    "-x**4 + x**3*y**2 - x**3*y + 2*x**3 - x**2*y**2 + x**2*y - x*y - x + y"
+  ],
+  "gcd_of_resultants": "y**2*(y - 1)**5",
+  "remaining_roots_in_open_unit_interval": 0
+}

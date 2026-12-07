@@ -1,0 +1,15 @@
+{
+  "permutations": 5040,
+  "distinct_ordered_words": 1680,
+  "actual_signatures_matched": 1680,
+  "unrestricted_words": 0,
+  "fixed_cvc5": [
+    "sat"
+  ],
+  "full_cvc5": [
+    "sat"
+  ],
+  "full_z3": [
+    "sat"
+  ]
+}

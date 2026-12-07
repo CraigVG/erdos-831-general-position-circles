@@ -1,0 +1,12 @@
+Loaded ALL 104364 Stage-1 excluded words. Running incremental cvc5 across 52 workers...
+{
+  "total_stage1_words": 104364,
+  "indep_cvc5_excluded": 104364,
+  "mask_methods": {
+    "unsat": 160285,
+    "sign": 4,
+    "gp": 0
+  },
+  "failures": [],
+  "elapsed_sec": 699.44
+}

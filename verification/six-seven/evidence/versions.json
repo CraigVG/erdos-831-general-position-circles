@@ -1,0 +1,9 @@
+{
+  "python": "3.11.2",
+  "sympy": "1.11.1",
+  "z3": "4.8.12",
+  "cvc5": "This is cvc5 version 1.0.3",
+  "g++": "g++ (Debian 12.2.0-14+deb12u1) 12.2.0",
+  "Singular": "Singular for x86_64-Linux version 4.3.1 (4313, 64 bit) Apr 27 2023 08:16:02",
+  "fplll-tools": "5.4.4-3"
+}

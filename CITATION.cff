@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using these results or the verification code."
+title: "Small values of the minimum number of distinct circumradii"
+type: software
+authors:
+  - family-names: "Vander Galien"
+    given-names: "Craig"
+    affiliation: "Independent researcher"
+    orcid: "https://orcid.org/0009-0002-7714-2210"
+version: "1.0.0"
+date-released: "2026-12-07"
+repository-code: "https://github.com/CraigVG/erdos-831-general-position-circles"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Small values of the minimum number of distinct circumradii"
+  authors:
+    - family-names: "Vander Galien"
+      given-names: "Craig"
+      orcid: "https://orcid.org/0009-0002-7714-2210"
+  year: 2026
+  version: "1.0.0"

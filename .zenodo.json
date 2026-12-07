@@ -1,0 +1,15 @@
+{
+  "title": "Small values of the minimum number of distinct circumradii",
+  "version": "1.0.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {"name": "Vander Galien, Craig", "affiliation": "Independent researcher", "orcid": "0009-0002-7714-2210"}
+  ],
+  "description": "Computer-assisted proofs that five, six and seven points in the plane, with no three collinear and no four concyclic, determine at least four, five and eight distinct triangle circumradii, respectively. Explicit configurations attain each minimum. Includes the preprint, source files, verification programs and replay records. The asymptotic question in Erdős problem 831 remains open. Original text, figures and records are CC BY 4.0. Original code is MIT licensed.",
+  "keywords": ["discrete geometry", "circumradii", "Erdős problems", "computer-assisted proof", "combinatorial geometry"],
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {"identifier": "https://www.erdosproblems.com/831", "relation": "references", "scheme": "url"}
+  ]
+}

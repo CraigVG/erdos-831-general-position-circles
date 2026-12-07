@@ -1,0 +1,33 @@
+{
+  "five_point_projections": {
+    "ranked_inputs": 45638,
+    "restricted": 45453,
+    "wildcards": 185,
+    "masks": 103577
+  },
+  "seven_point_orbits": 2578120,
+  "compatible_orientations": 105213,
+  "first_linear_pass": {
+    "z3_excluded": 104364,
+    "cvc5_excluded": 104364
+  },
+  "fixed_disagreements": 0,
+  "full_metric_pass_inputs": 849,
+  "full_metric_initial": {
+    "z3_excluded": 806,
+    "cvc5_excluded": 840
+  },
+  "second_solver_rechecks": 38,
+  "full_metric_excluded_by_both": 842,
+  "remaining_algebraic_cases": [
+    "00112122322334412232233443344554556",
+    "00133341141122634114112266223353354",
+    "00133451151122645115112266223353354",
+    "00144351151122635115112266223353354",
+    "01122112223333422333444453444455566",
+    "01234234545666534565666546655434321",
+    "01235234645665434565656436645324210"
+  ],
+  "algebraic_cases_excluded": 7,
+  "seven_radius_words_remaining": 0
+}

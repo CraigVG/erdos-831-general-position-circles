@@ -1,0 +1,495 @@
+{
+  "orbits": 36,
+  "labelled_unordered_colours": 2856,
+  "patterns": {
+    "0010120211": [
+      {
+        "reason": "nonzero product required zero",
+        "factors": [
+          "b*c - 1",
+          "a - 1",
+          "a - b*c"
+        ]
+      },
+      {
+        "equation": "a*b*c + a*b*d + a*b + a*d - b**2*c - b*c*d - b*c - b*d",
+        "variable": "c",
+        "coefficient_zero": {
+          "equation": "a - b - d - 1",
+          "variable": "a",
+          "coefficient_nonzero": {
+            "reason": "nonzero product required zero",
+            "factors": [
+              "d + 1",
+              "b + 1",
+              "b + d"
+            ]
+          }
+        },
+        "coefficient_nonzero": {
+          "reason": "nonzero product required zero",
+          "factors": [
+            "a + b*d",
+            "a*d + b"
+          ]
+        }
+      }
+    ],
+    "0010120212": [
+      "collinear",
+      "concyclic",
+      "collinear",
+      "collinear"
+    ],
+    "0010121000": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0010121001": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0010121002": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0010121011": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0010121012": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0010121102": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0010121200": [
+      "collinear",
+      "concyclic",
+      "concyclic",
+      "collinear"
+    ],
+    "0010121201": [
+      "collinear",
+      "concyclic",
+      "concyclic",
+      "collinear"
+    ],
+    "0010121202": [
+      "collinear",
+      "concyclic",
+      "concyclic",
+      "collinear"
+    ],
+    "0010121211": [
+      "collinear",
+      "concyclic",
+      "collinear",
+      "concyclic"
+    ],
+    "0010121212": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0010122000": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0010122001": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0010122002": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0010122011": [
+      "collinear",
+      "concyclic",
+      "concyclic",
+      "collinear"
+    ],
+    "0010122012": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0010122102": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0010122200": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0010122201": [
+      "collinear",
+      "concyclic",
+      "collinear",
+      "concyclic"
+    ],
+    "0010122211": [
+      "collinear",
+      {
+        "reason": "nonzero product required zero",
+        "factors": [
+          "b + 1",
+          "a - 1",
+          "a + b"
+        ]
+      },
+      "collinear",
+      {
+        "reason": "nonzero product required zero",
+        "factors": [
+          "b + 1",
+          "b",
+          "a - c"
+        ]
+      }
+    ],
+    "0011001122": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0011011100": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0011011102": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0011011122": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0011011202": [
+      "collinear",
+      "concyclic",
+      "concyclic",
+      "collinear"
+    ],
+    "0011021200": [
+      {
+        "equation": "a*b - a*c*d + a*c - a*d - b*c + b*d - b + c*d",
+        "variable": "a",
+        "coefficient_zero": {
+          "equation": "b - c*d + c - d",
+          "variable": "c",
+          "coefficient_nonzero": {
+            "reason": "nonzero product required zero",
+            "factors": [
+              "d",
+              "b - 1",
+              "b - d**2"
+            ]
+          }
+        },
+        "coefficient_nonzero": {
+          "reason": "nonzero product required zero",
+          "factors": [
+            "d - 1",
+            "b*c - b*d + b - c*d"
+          ]
+        }
+      },
+      {
+        "reason": "nonzero product required zero",
+        "factors": [
+          "a",
+          "b - c*d",
+          "b + 1",
+          "b + c*d"
+        ]
+      }
+    ],
+    "0011021202": [
+      "collinear",
+      {
+        "equation": "a*b*c - 2*a*b - a*c - b**2 - 2*b*c + b",
+        "variable": "a",
+        "coefficient_zero": {
+          "equation": "b + 2*c - 1",
+          "variable": "c",
+          "coefficient_nonzero": {
+            "reason": "nonzero product required zero",
+            "factors": [
+              "b + 1"
+            ]
+          }
+        },
+        "coefficient_nonzero": {
+          "reason": "nonzero product required zero",
+          "factors": [
+            "b",
+            "b + c"
+          ]
+        }
+      },
+      "collinear",
+      "collinear"
+    ],
+    "0011021210": [
+      "concyclic",
+      "concyclic"
+    ],
+    "0011021212": [
+      "collinear",
+      {
+        "reason": "nonzero product required zero",
+        "factors": [
+          "b - 1",
+          "b + 1",
+          "a",
+          "a**2 - b",
+          "a**2 + b"
+        ]
+      },
+      "collinear",
+      {
+        "reason": "nonzero product required zero",
+        "factors": [
+          "b",
+          "a - 1",
+          "a + 1",
+          "a*b - 1",
+          "a*b + 1"
+        ]
+      }
+    ],
+    "0011021220": [
+      {
+        "reason": "nonzero product required zero",
+        "factors": [
+          "a - b*c",
+          "a**2 - b*c",
+          "a**2 + b*c"
+        ]
+      },
+      {
+        "reason": "nonzero product required zero",
+        "factors": [
+          "a - b*c",
+          "a + b*c",
+          "a**2 - b*c",
+          "a**2 + b*c"
+        ]
+      }
+    ],
+    "0011022201": [
+      "concyclic"
+    ],
+    "0011122002": [
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear",
+      "collinear"
+    ],
+    "0011122010": [
+      "collinear",
+      {
+        "equation": "a*c**2 - b**2",
+        "variable": "a",
+        "coefficient_nonzero": {
+          "p": "b**2*c - b**2 + 2*b*c**2 + 2*b*c - c**3 + c**2",
+          "q": "b**2*c + b**2 + 2*b*c**2 - 2*b*c - c**3 - c**2",
+          "coefficient": "-b",
+          "nonzero": "2*b**3 - 2*b**2*c + 2*b*c**2 - 2*c**3"
+        }
+      },
+      "collinear",
+      "collinear"
+    ],
+    "0011221220": {
+      "proof": "real positivity",
+      "squared_radius_identities": 10,
+      "resultant_certificate": "64p+3qu^2+4p^3+11p^2q+32p^2+2pqu, p>0, q,u>=0"
+    }
+  },
+  "controls": {
+    "named_colourings_after_chord_filter": 17136,
+    "witness_points": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        9
+      ]
+    ],
+    "witness_branches_recovered": 1,
+    "squared_radii_in_triple_order": [
+      "25/2",
+      "25/2",
+      "65/2",
+      "1625/162",
+      "1625/18",
+      "1625/18",
+      "65/2",
+      "25/2",
+      "25/2",
+      "1625/162"
+    ]
+  }
+}

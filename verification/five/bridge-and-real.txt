@@ -1,0 +1,22 @@
+=== 1. Bridge Theorem: Real Cartesian (x_i,y_i) <-> (z_i,w_i) <-> Slopes t_{ij} ===
+  [PASS] Collinearity: t01-t02 == 2i*area2/(z1*z2), Delta_zw == -2i*area2
+  [PASS] Concyclicity: circle_det_zw == +-2i*circle_det_xy, num(t02*t13-t03*t12)/circle_det_xy == -2*I
+  [PASS] Common-chord factorization: num(R2(012)-R2(013)) / (circle_det_xy * ref_zw) == -I/2
+  [PASS] Quadruple point-consistency identity (2) holds identically
+  [PASS] Coordinate reconstruction z_m and circumradius formula (3) verified identically
+
+=== 2. Pure-Real Verification of 36th Orbit 0011221220 (Singular + SymPy over Q) ===
+  check_para_x=1
+check_para_y=1
+check_D1=1
+check_D2=1
+check_4AB=1
+check_areaA=1
+check_areaB=1
+check_areaC=1
+SINGULAR_REAL_IDENTITIES_OK=1
+  [PASS] SymPy resultant & positivity certificate W >= 64p > 0 verified!
+  SINGULAR_RESULTANT_OK=1
+  [PASS] Independent elementary proof (sallerk §5c second proof) verified!
+
+ALL BRIDGE AND REAL-CASE CHECKS PASSED!

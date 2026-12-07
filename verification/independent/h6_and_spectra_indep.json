@@ -1,0 +1,181 @@
+{
+  "f5_combinatorial": {
+    "surviving_ge5_labelled": 12,
+    "all_isomorphic_to_C5_complement": true
+  },
+  "five_point_enumeration": {
+    "4": {
+      "k": 4,
+      "total_rgfs": 34105,
+      "orbits_after_chord": 206,
+      "orbits_after_chord_quad": 115,
+      "orbits_after_chord_quad_f5": 110,
+      "orbits_after_all4": 99,
+      "matches_laneC_exact_set": true
+    },
+    "5": {
+      "k": 5,
+      "total_rgfs": 42525,
+      "orbits_after_chord": 328,
+      "orbits_after_chord_quad": 227,
+      "orbits_after_chord_quad_f5": 225,
+      "orbits_after_all4": 212,
+      "matches_laneC_exact_set": true
+    },
+    "6": {
+      "k": 6,
+      "total_rgfs": 22827,
+      "orbits_after_chord": 213,
+      "orbits_after_chord_quad": 174,
+      "orbits_after_chord_quad_f5": 173,
+      "orbits_after_all4": 168,
+      "matches_laneC_exact_set": true
+    },
+    "7": {
+      "k": 7,
+      "total_rgfs": 5880,
+      "orbits_after_chord": 70,
+      "orbits_after_chord_quad": 63,
+      "orbits_after_chord_quad_f5": 63,
+      "orbits_after_all4": 62,
+      "matches_laneC_exact_set": true
+    }
+  },
+  "positive_controls": [
+    {
+      "id": 0,
+      "n": 5,
+      "radii": 4,
+      "z3_with_exact_signs": "sat"
+    },
+    {
+      "id": 1,
+      "n": 6,
+      "radii": 6,
+      "z3_with_exact_signs": "sat"
+    },
+    {
+      "id": 2,
+      "n": 7,
+      "radii": 12,
+      "z3_with_exact_signs": "sat"
+    },
+    {
+      "id": 3,
+      "n": 5,
+      "radii": 10,
+      "z3_with_exact_signs": "sat"
+    },
+    {
+      "id": 4,
+      "n": 5,
+      "radii": 10,
+      "z3_with_exact_signs": "sat"
+    },
+    {
+      "id": 5,
+      "n": 5,
+      "radii": 10,
+      "z3_with_exact_signs": "sat"
+    },
+    {
+      "id": 6,
+      "n": 6,
+      "radii": 20,
+      "z3_with_exact_signs": "sat"
+    },
+    {
+      "id": 7,
+      "n": 6,
+      "radii": 20,
+      "z3_with_exact_signs": "sat"
+    },
+    {
+      "id": 8,
+      "n": 6,
+      "radii": 20,
+      "z3_with_exact_signs": "sat"
+    },
+    {
+      "id": 9,
+      "n": 7,
+      "radii": 35,
+      "z3_with_exact_signs": "sat"
+    },
+    {
+      "id": 10,
+      "n": 7,
+      "radii": 35,
+      "z3_with_exact_signs": "sat"
+    },
+    {
+      "id": 11,
+      "n": 7,
+      "radii": 35,
+      "z3_with_exact_signs": "sat"
+    },
+    {
+      "id": "six_point_witness",
+      "n": 6,
+      "radii": 5,
+      "z3": "sat",
+      "cvc5": "sat"
+    },
+    {
+      "id": "seven_point_witness",
+      "n": 7,
+      "radii": 8,
+      "z3": "sat",
+      "cvc5": "sat"
+    }
+  ],
+  "h6_lower_bound": {
+    "total_5pt_4colour_orders": 2376,
+    "indep_z3_sat": 44,
+    "indep_cvc5_sat": 44,
+    "indep_unknown": 0,
+    "laneC_sat": 46,
+    "indep_sat_lane_unsat": [],
+    "indep_unsat_lane_sat": [
+      [
+        "0011123230",
+        "3210"
+      ],
+      [
+        "0011232302",
+        "2310"
+      ]
+    ],
+    "independent_backtrack_join_on_indep44": {
+      "input_survivors": 44,
+      "labelled_s5_words": 3900,
+      "backtrack_nodes_visited": 41056,
+      "max_depth_of_10_reached": 8,
+      "labelled_six_point_completions": 0
+    },
+    "independent_backtrack_join_on_lane46": {
+      "input_survivors": 46,
+      "labelled_s5_words": 4140,
+      "backtrack_nodes_visited": 49418,
+      "max_depth_of_10_reached": 8,
+      "labelled_six_point_completions": 0
+    }
+  },
+  "spectrum_coverage_audit": {
+    "spectrum5": {
+      "total_types": 212,
+      "unsat_count": 212,
+      "non_unsat": {}
+    },
+    "spectrum6": {
+      "total_types": 168,
+      "unsat_count": 168,
+      "non_unsat": {}
+    },
+    "spectrum7": {
+      "total_types": 62,
+      "unsat_count": 62,
+      "non_unsat": {}
+    }
+  }
+}

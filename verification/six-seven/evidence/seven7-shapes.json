@@ -1,0 +1,109 @@
+{
+  "shards": 16,
+  "seed_orbits": 100881,
+  "totals": {
+    "rooted_six": 137998538,
+    "canonical_six": 22735654,
+    "reached_seven": 18053847,
+    "canonical_seven": 2578120
+  },
+  "total_seven_words": 2578120,
+  "detail": [
+    {
+      "shard": 0,
+      "count": 134820,
+      "rooted_six": 8564481,
+      "sha256": "5c8550eb972cf8f3b0c8e08b60033031efa23862b1ddc6b659d41849aa8fb8ac"
+    },
+    {
+      "shard": 1,
+      "count": 137528,
+      "rooted_six": 8679090,
+      "sha256": "a55699a4c982577548a0cf44ead5ba450cf6d30da8302a0fb85c334ca8ca034c"
+    },
+    {
+      "shard": 2,
+      "count": 192519,
+      "rooted_six": 8680231,
+      "sha256": "b2a77e2aab7cadf98783cbaf0af7ff2ebf2ccb36bc29ae4d0e9df3a9c6b347b7"
+    },
+    {
+      "shard": 3,
+      "count": 192721,
+      "rooted_six": 8693191,
+      "sha256": "f5404a8fe21b5ce5cf36d198dd003553bda95b0f85d9462aea61e34a19a79353"
+    },
+    {
+      "shard": 4,
+      "count": 175324,
+      "rooted_six": 8676047,
+      "sha256": "bb6ca106ec0e45bfc11ca5d5672c73c2a70d9e7be3aa6a251127e1b3836a5042"
+    },
+    {
+      "shard": 5,
+      "count": 167069,
+      "rooted_six": 8590554,
+      "sha256": "8ae112817140f7b1db2cc25e4a9567ab4cfc0bbc0327cd2be7dd86309a89d001"
+    },
+    {
+      "shard": 6,
+      "count": 158044,
+      "rooted_six": 8658742,
+      "sha256": "dff69d80bd7505a04e0f889f5460cebd78c90eda5e5f438bbcbd3234b9f7403f"
+    },
+    {
+      "shard": 7,
+      "count": 180271,
+      "rooted_six": 8695451,
+      "sha256": "ca5878de1afff663b50c1fa8ddad5aea9505080147ddfcc4ceb7747da11bd190"
+    },
+    {
+      "shard": 8,
+      "count": 198488,
+      "rooted_six": 8680043,
+      "sha256": "c210f630bbb67eff2e2ebedd38eb2231515d08b389ba80771d1142eb0a3cdb6e"
+    },
+    {
+      "shard": 9,
+      "count": 161032,
+      "rooted_six": 8603524,
+      "sha256": "18e9553349d4f2e22bd0d35ba765d4a6bb6f02fef5bca54f2f92dacd9bf9ca09"
+    },
+    {
+      "shard": 10,
+      "count": 134995,
+      "rooted_six": 8558507,
+      "sha256": "a8cf4332554b710f0a49fbef4d8c137ac33f02c6e2b4372e96b9b9925d911b87"
+    },
+    {
+      "shard": 11,
+      "count": 150972,
+      "rooted_six": 8791321,
+      "sha256": "ad1bbf087c3f57d3b9201e1fa57b2b79c78b91bd72490a34a589f84f4f5613b8"
+    },
+    {
+      "shard": 12,
+      "count": 166689,
+      "rooted_six": 8567893,
+      "sha256": "22403d28af30cf147b15b334ad31b403be90869c8293035184cbc3772c870ca6"
+    },
+    {
+      "shard": 13,
+      "count": 134088,
+      "rooted_six": 8528771,
+      "sha256": "bbd7e95d7af33acaae5b00a0979372e3e25bdaa20559e0168ac255a0157edca3"
+    },
+    {
+      "shard": 14,
+      "count": 134530,
+      "rooted_six": 8353423,
+      "sha256": "78f81523164352d5036d0d6185635e8ef473ad4499da5edcb8a3252d65f3d7f2"
+    },
+    {
+      "shard": 15,
+      "count": 159030,
+      "rooted_six": 8677269,
+      "sha256": "8026c52bc71aa9240651d6791e67addefa9fe2045076d5fae5f4ce215adebc36"
+    }
+  ]
+}

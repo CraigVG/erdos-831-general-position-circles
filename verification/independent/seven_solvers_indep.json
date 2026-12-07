@@ -1,0 +1,44 @@
+{
+  "six_colour_seven_point": {
+    "exact_set_match_26": true,
+    "z3_unsat": 26,
+    "cvc5_unsat": 26
+  },
+  "orientation_join_comparison": {
+    "total_oriented_words": 105213,
+    "exact_word_and_mask_set_match_all_105213": true,
+    "stage1_excluded_count": 104364,
+    "stage1_sign_excluded_count": 4,
+    "stage2_excluded_count": 842,
+    "stage2_remaining_count": 7,
+    "stage2_remaining_words": [
+      "00112122322334412232233443344554556",
+      "00133341141122634114112266223353354",
+      "00133451151122645115112266223353354",
+      "00144351151122635115112266223353354",
+      "01122112223333422333444453444455566",
+      "01234234545666534565666546655434321",
+      "01235234645665434565656436645324210"
+    ]
+  },
+  "five_point_orientation_audit_sample": {
+    "total_restricted": 45453,
+    "sample_size": 2000,
+    "indep_cvc5_unsat": 2000,
+    "non_unsat": []
+  },
+  "stage1_independent_sample": {
+    "checked_words": 2004,
+    "includes_all_sign_excluded": 4,
+    "indep_z3_excluded": 2004,
+    "indep_cvc5_excluded": 2004,
+    "failures": []
+  },
+  "stage2_independent_all_842": {
+    "total_words": 842,
+    "indep_z3_excluded": 842,
+    "indep_cvc5_excluded": 842,
+    "z3_non_excluded": {},
+    "cvc5_non_excluded": {}
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "oriented_words": 105213,
+  "remain_after_both": 849,
+  "method_counts": {
+    "z3": {
+      "unsat": 160448,
+      "sat": 849,
+      "sign": 4
+    },
+    "cvc5": {
+      "unsat": 160448,
+      "sat": 849,
+      "sign": 4
+    }
+  },
+  "disagreements": 0,
+  "masks": [
+    {
+      "shard": 0,
+      "count": 5936,
+      "sha256": "156a61dd2749831cb7aa6c15171cbaef313fc11e906b1196e01d30ee01520ad8"
+    },
+    {
+      "shard": 1,
+      "count": 6876,
+      "sha256": "6afb01a00fe09cb8a2a4385581b820ad99cf4dbb0f79c843f18bf06af4b42df1"
+    },
+    {
+      "shard": 2,
+      "count": 6262,
+      "sha256": "74e2bc971df7beb2f50bc51b856a55473f7fea91f9ef2e84bcd8ed033ee468a4"
+    },
+    {
+      "shard": 3,
+      "count": 6880,
+      "sha256": "cb8eed7816606fa5bfa82e7b370437ef24a595d42665ddd38ff767b1d8bf8c99"
+    },
+    {
+      "shard": 4,
+      "count": 8285,
+      "sha256": "16e4cc6ce5fa71075fe727265ec1fddc0336d134443f4d1fec0d2ab8a6f3ac2c"
+    },
+    {
+      "shard": 5,
+      "count": 6296,
+      "sha256": "545057a4cee77445c2bfc2592a4f3f4b6c0dba4f4c2bc65594ef77cc07a5ad3e"
+    },
+    {
+      "shard": 6,
+      "count": 6156,
+      "sha256": "e4c306ba23d633409af31b95160e8b95b3acee027c5a9c6ca926f2795901c0c7"
+    },
+    {
+      "shard": 7,
+      "count": 8778,
+      "sha256": "8eda7b59199ea01c47168716593e0adcd17fdb9c20834d87c5b5a486d00d0b7b"
+    },
+    {
+      "shard": 8,
+      "count": 7499,
+      "sha256": "aa6fcd35955807ab8bcb5f982d02231b864365e171b6f94787ae7fbf7412f759"
+    },
+    {
+      "shard": 9,
+      "count": 7086,
+      "sha256": "70c816099fd7e216e3eaedd15a68a161e4356310bbff08a1cc9c94178f26594a"
+    },
+    {
+      "shard": 10,
+      "count": 4583,
+      "sha256": "7e0179cca2782c9c2b45e15f91ec7af36f1df9f7e208ac3f2f5fe86dac4cbe44"
+    },
+    {
+      "shard": 11,
+      "count": 5536,
+      "sha256": "4d0140282a84867af2ed0d474d29d56dece0b12021f0ebec536df61b1dcf6179"
+    },
+    {
+      "shard": 12,
+      "count": 5531,
+      "sha256": "870fb912f1e24eb759e9529fa016207ea7e6121177220a849f1dbf2b42839bd3"
+    },
+    {
+      "shard": 13,
+      "count": 5776,
+      "sha256": "47fb889eb993928a6d5b0461bef4fafca3d71963757bf3414cbda322d562274b"
+    },
+    {
+      "shard": 14,
+      "count": 4777,
+      "sha256": "64a4f4f3844bb26751d8d8d4389e9cf433c2e1cc9e91521f629bf05eead89d1e"
+    },
+    {
+      "shard": 15,
+      "count": 8956,
+      "sha256": "37fe5215eeee472f71597c60e3b9340b378c91cabb577beb999b237565e6bb91"
+    }
+  ]
+}

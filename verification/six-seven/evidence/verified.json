@@ -1,0 +1,13 @@
+{
+  "five_four_colour_systems": 2376,
+  "five_four_colour_satisfiable": 46,
+  "five_table_sizes": {
+    "4": 46,
+    "5": 1119,
+    "6": 9231
+  },
+  "six_colour_seven_point_candidates": 26,
+  "remaining_at_six_colours": 0,
+  "six_point_upper": 5,
+  "seven_point_upper": 8
+}

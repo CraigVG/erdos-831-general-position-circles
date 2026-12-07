@@ -1,0 +1,228 @@
+{
+  "unit_orbits_over_Q": 35,
+  "total_orbits": 36,
+  "results": {
+    "0010120211": {
+      "name": "0010120211",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.725,
+      "eq_count": 11
+    },
+    "0010120212": {
+      "name": "0010120212",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.556,
+      "eq_count": 10
+    },
+    "0010121000": {
+      "name": "0010121000",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.783,
+      "eq_count": 11
+    },
+    "0010121001": {
+      "name": "0010121001",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.619,
+      "eq_count": 9
+    },
+    "0010121002": {
+      "name": "0010121002",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.673,
+      "eq_count": 9
+    },
+    "0010121011": {
+      "name": "0010121011",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.678,
+      "eq_count": 10
+    },
+    "0010121012": {
+      "name": "0010121012",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.577,
+      "eq_count": 8
+    },
+    "0010121102": {
+      "name": "0010121102",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.6,
+      "eq_count": 9
+    },
+    "0010121200": {
+      "name": "0010121200",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.99,
+      "eq_count": 9
+    },
+    "0010121201": {
+      "name": "0010121201",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.803,
+      "eq_count": 8
+    },
+    "0010121202": {
+      "name": "0010121202",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.853,
+      "eq_count": 8
+    },
+    "0010121211": {
+      "name": "0010121211",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.608,
+      "eq_count": 10
+    },
+    "0010121212": {
+      "name": "0010121212",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.713,
+      "eq_count": 8
+    },
+    "0010122000": {
+      "name": "0010122000",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.865,
+      "eq_count": 11
+    },
+    "0010122001": {
+      "name": "0010122001",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.802,
+      "eq_count": 9
+    },
+    "0010122002": {
+      "name": "0010122002",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.637,
+      "eq_count": 9
+    },
+    "0010122011": {
+      "name": "0010122011",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.625,
+      "eq_count": 9
+    },
+    "0010122012": {
+      "name": "0010122012",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.611,
+      "eq_count": 8
+    },
+    "0010122102": {
+      "name": "0010122102",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.371,
+      "eq_count": 9
+    },
+    "0010122200": {
+      "name": "0010122200",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 1.05,
+      "eq_count": 9
+    },
+    "0010122201": {
+      "name": "0010122201",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.971,
+      "eq_count": 8
+    },
+    "0010122211": {
+      "name": "0010122211",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.764,
+      "eq_count": 9
+    },
+    "0011001122": {
+      "name": "0011001122",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.86,
+      "eq_count": 8
+    },
+    "0011011100": {
+      "name": "0011011100",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 1.205,
+      "eq_count": 10
+    },
+    "0011011102": {
+      "name": "0011011102",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.917,
+      "eq_count": 8
+    },
+    "0011011122": {
+      "name": "0011011122",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 2.204,
+      "eq_count": 8
+    },
+    "0011011202": {
+      "name": "0011011202",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.969,
+      "eq_count": 7
+    },
+    "0011021200": {
+      "name": "0011021200",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 1.306,
+      "eq_count": 8
+    },
+    "0011021202": {
+      "name": "0011021202",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 2.029,
+      "eq_count": 7
+    },
+    "0011021210": {
+      "name": "0011021210",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 1.545,
+      "eq_count": 7
+    },
+    "0011021212": {
+      "name": "0011021212",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 3.814,
+      "eq_count": 7
+    },
+    "0011021220": {
+      "name": "0011021220",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 4.046,
+      "eq_count": 7
+    },
+    "0011022201": {
+      "name": "0011022201",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 5.473,
+      "eq_count": 7
+    },
+    "0011122002": {
+      "name": "0011122002",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_20",
+      "elapsed_s": 0.933,
+      "eq_count": 8
+    },
+    "0011122010": {
+      "name": "0011122010",
+      "result": "RESULT: UNIT_ZW_AT_GUARD_25",
+      "elapsed_s": 1.609,
+      "eq_count": 7
+    },
+    "0011221220": {
+      "name": "0011221220",
+      "result": "RESULT: NON_UNIT_ZW dim=1 ngens=23",
+      "elapsed_s": 52.697,
+      "eq_count": 8
+    },
+    "WITNESS_4RAD": {
+      "name": "WITNESS_4RAD",
+      "result": "RESULT: NON_UNIT_ZW dim=2 ngens=6",
+      "elapsed_s": 2.268,
+      "eq_count": 7
+    }
+  }
+}

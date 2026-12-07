@@ -1,0 +1,812 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,textwidth=6.2in,textheight=8.85in,centering]{geometry}
+\usepackage{amssymb,booktabs,array,mathtools}
+\usepackage{xurl,tikz}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\file}[1]{\texttt{\detokenize{#1}}}
+\title[Small values for distinct circumradii]{Small values of the minimum number of distinct circumradii}
+\author{Craig Vander Galien}
+\address{Independent researcher, Chicago, Illinois, USA}
+\thanks{ORCID \href{https://orcid.org/0009-0002-7714-2210}{0009-0002-7714-2210}.}
+\date{}
+\begin{document}
+\begin{abstract}
+How many different circumradii must occur among the triangles spanned by
+five, six or seven points in general position? We determine the three minima:
+four, five and eight. The six-point example consists of three opposite pairs
+on a rectangular hyperbola. The seven-point example consists of two
+equilateral triangles and their common centre. For the lower bounds we
+enumerate possible assignments of radii to triples. Equalities on a common
+chord suffice for much of the five-point calculation. For seven points,
+five-point radius orders and determinant signs, followed by seven-point
+linear relaxations, reduce the enumeration to seven cases. Exact hyperbola
+order comparisons or algebraic arguments exclude these cases.
+\end{abstract}
+\maketitle
+
+\section{The question}
+Call a finite set in the Euclidean plane \emph{admissible} if no three of
+its points lie on a line and no four lie on a circle. Write $R(T)$ for the
+circumradius of a triangle on a triple $T$. In 1975 Erd\H{o}s asked for an
+estimate, or if possible a determination, of
+\[
+ h(n)=\min_{\substack{|P|=n\\P\ \mathrm{admissible}}}
+       \bigl|\{R(T):T\in\tbinom P3\}\bigr|.
+\]
+He gave the question on p.~3 of \cite{erd75} and returned to it on p.~46
+of \emph{Eureka} 51 \cite{erd92}.\footnote{Issue 51 (March 1992) contains the article on pp.~44--48. Issue 52 appeared in March 1993.} It is Problem 831 in Bloom's catalogue
+\cite{bloom}. The next question in the original paper, now Problem 827,
+asks how large $P$ must be to contain a prescribed number of points
+\emph{all} of whose triples have different radii. For sets neither all collinear nor all concyclic, Elekes
+proved that the minimum number of circumradii has order $\Theta(n)$ \cite{elekes}.
+
+The first example already has repeated radii. As E.~Szekeres observed,
+adjoining the orthocentre of a non-right triangle makes all four
+circumradii equal \cite[p.~2]{erd75}. For example, an equilateral triangle
+and its centre are admissible. Thus $h(4)=1$. For $n\ge5$ the available
+bounds include
+\begin{equation}\label{eq:growth}
+ \lfloor n/2\rfloor\le h(n)\le n^2\exp\bigl(O(\sqrt{\log n})\bigr).
+\end{equation}
+The lower estimate follows from Pinchasi's theorem \cite{pin} and the
+upper estimate from a construction of SamKorsky \cite{korsky}. We return
+to both in Section~\ref{sec:growth}.
+
+\begin{theorem}\label{thm}
+The minima for five, six and seven points are $h(5)=4$, $h(6)=5$ and
+$h(7)=8$.
+\end{theorem}
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Number of points &5&6&7\\
+\midrule
+Radii in sallerk's lattice examples \cite{saller} &4&6&12\\
+Minimum &4&5&8\\
+\bottomrule
+\end{tabular}
+\end{center}
+For five points sallerk had narrowed the possibilities to three or four.
+We use the known extremal example and close the remaining lower-bound
+cases. For six and seven points both the examples and the lower bounds
+change. The proof uses exact computations. Each exclusion below concerns a
+necessary condition on an admissible set. An assignment satisfying such a
+condition is carried forward without assuming that points realizing it exist.
+
+\section{Three configurations}
+Write $P_i=(x_i,y_i)$. Let $d_{ij}=|P_i-P_j|^2$ and $\Delta_{ijk}=\det(P_j-P_i,P_k-P_i)$.
+We use the squared radius throughout the computations:
+\begin{equation}\label{eq:radius}
+ R_{ijk}^2=\frac{d_{ij}d_{ik}d_{jk}}{4\Delta_{ijk}^2}.
+\end{equation}
+The sign of the four-row determinant with rows
+$(x_i,y_i,x_i^2+y_i^2,1)$ distinguishes the two sides of a circumcircle
+once an orientation has been fixed. Its nonvanishing suffices for checking
+admissibility when the triples are noncollinear.
+
+\subsection{Five points} Take sallerk's points \cite{saller}
+\[
+ (0,0),\quad(0,7),\quad(2,6),\quad(4,3),\quad(6,9).
+\]
+All ten triangle and five circle determinants are nonzero.
+Formula \eqref{eq:radius} gives $25/2$ four times, and $65/2$,
+$1625/162$ and $1625/18$ twice each. For instance the first triple has
+squared sides $49,40,5$ and determinant $-14$, giving $25/2$.
+
+\subsection{Six points} A rectangular hyperbola makes the sign of each
+parameter immaterial to the radius. On $(t,K/t)$ a subtraction gives
+$d_{pq}=(p-q)^2(1+K^2/(p^2q^2))$. Applying \eqref{eq:radius} and cancelling
+the three squared parameter differences gives
+\begin{equation}\label{eq:hyp}
+ 4R_{pqr}^2=\frac{(p^2q^2+K^2)(p^2r^2+K^2)(q^2r^2+K^2)}
+ {K^2p^2q^2r^2}.
+\end{equation}
+Choose
+\[
+ u=(4-\sqrt6)/10,\qquad x=\sqrt u,\qquad
+ (X_1,X_2,X_3)=\left(x,\,x\frac{10u-7}{7u-4},\,-2x\right).
+\]
+Set $a_i=\sqrt{(1+X_i)/(1-X_i)}$ with positive square roots and
+$K=a_1a_2a_3$. Use the six parameters $\pm a_1,\pm a_2,\pm a_3$.
+The eight ways to choose one point from each opposite pair give one radius,
+say $R_*$. The full list, in increasing order, is
+\[
+\begin{array}{c|ccccc}
+ R^2/R_*^2&32u-4&1&12/5-8u&16/5-4u&6-8u\\
+ \text{multiplicity}&2&8&4&4&2
+\end{array}
+\]
+as follows by reduction modulo $10x^4-8x^2+1$ in \eqref{eq:hyp}.
+The interval $(39/100,40/100)$ isolates $x$. It selects the real
+embedding, in which $|X_i|<1$ and the three $a_i$ are distinct.
+
+A line meets the hyperbola at most twice. Substitution of $(t,K/t)$ into
+a circle equation and multiplication by $t^2$ give a monic quartic with
+constant term $K^2$. Four parameters on one circle must have product
+$K^2$. For each of the fifteen choices the squared product differs from
+$K^4$ in $\Q(x)$. An independent computation instead formed every triangle
+and circle determinant from the six coordinates, with exact radical
+arithmetic for identities and enclosing intervals at the positive real
+embedding to certify nonvanishing.
+
+\subsection{Seven points} In the following list a pair $(X,Y)$ denotes
+the Euclidean point $(X,\sqrt3\,Y)$. Put $s=\sqrt{33}$, $a=1/2$ and
+$b=1-s/6$. Take
+\[
+\begin{gathered}
+ (2,0),\ (-1,1),\ (-1,-1),\\
+ (2a,2b),\ (-a-3b,a-b),\ (-a+3b,-a-b),\quad (0,0).
+\end{gathered}
+\]
+Successive rotations by $120^\circ$ give each displayed triangle from its
+first vertex. This accounts for the repeated radii without identifying
+the two triangles' circumcircles. Substitution in \eqref{eq:radius} gives
+the following values.
+\[
+\begin{array}{c|rrrr}
+ R^2&24-4s&(21-3s)/2&(171-27s)/8&72-12s\\
+ \text{multiplicity}&4&3&3&9\\[2pt]
+ R^2&4&(27-3s)/2&12&36\\
+ \text{multiplicity}&4&3&6&3
+\end{array}
+\]
+All 35 triangle and 35 circle determinants are nonzero. One can check
+this in $\Q(s)$ by taking the constant $\sqrt3$ out of the $y$ column.
+The independent verifier uses the actual Euclidean coordinates in
+$\Q(\sqrt3,\sqrt{33})$ and obtains the same assignment for every triple.
+
+\begin{figure}[htb]
+\centering
+\input{witness-figure.tex}
+\caption{Left, the six points on $xy=K$, with opposite pairs joined.
+Right, two equilateral triangles, their common centre and their circumcircles.}
+\end{figure}
+
+\section{Five points cannot have three radii}\label{sec:five}
+Label the vertices $0,1,2,3,4$. A word gives the colours of the triples
+$012$, $013$, $014$, $023$, $024$, $034$, $123$, $124$, $134$, $234$ in this lexicographic order,
+with colours assigned according to their radii. Through a fixed pair pass at most two circles of a specified radius,
+and either circle contains at most one further point. Hence no three
+triples on the same pair have the same colour. Enumerating the $3^{10}$
+words subject to this condition leaves 17,136. Renaming colours in order
+of first use leaves 2,856 partitions. Taking the least such word under
+permutation of the five vertices gives 36 representatives. A second
+enumeration colours the complementary edges of $K_5$ instead. The
+forbidden pattern there is a monochromatic triangle. This includes
+assignments using fewer than three colours.
+
+Sallerk used additional geometry to reduce the three-colour question to
+twelve patterns, and excluded five exactly \cite[\S\S5a--5c]{saller}.
+For the remaining seven, Singular gave the unit ideal after reduction
+modulo 32003 and 32749. A finite list of characteristics cannot by
+itself exclude a solution in characteristic zero. We work over $\Q$
+with the larger list of 36 so that this part of the proof needs only
+the common-pair counting rule.
+
+\subsection{A reflected angle} Regard a point as a complex number $z_i$
+and write $w_i=\overline{z_i}$ and
+$t_{ij}=(w_i-w_j)/(z_i-z_j)$. These quotients are nonzero. If the line
+$ij$ has direction angle $\theta$, then $t_{ij}=e^{-2i\theta}$.
+Two equal-radius triangles $pqr,pqs$ have equal squared sines of the
+angles subtending $pq$. Equality of the directed angles modulo $\pi$
+would put all four points on one circle. The other possibility, opposite
+directed angles modulo $\pi$, gives
+\begin{equation}\label{eq:reflect}
+ t_{pr}t_{ps}=t_{qr}t_{qs}.
+\end{equation}
+In particular the common chord determines a binomial equation after
+denominators are cleared. The nonconcyclicity condition used here is
+$t_{pr}t_{qs}\ne t_{ps}t_{qr}$.
+
+\subsection{The calculation over the rationals}
+Normalize $z_0=w_0=0$, $z_1=w_1=1$ by a similarity, then regard
+$z_2,z_3,z_4,w_2,w_3,w_4$ as independent indeterminates. For a prescribed
+word form the ideal generated as follows. Within each colour, join two
+triples when they share a pair. On each such edge take \eqref{eq:reflect}
+with denominators cleared. Between different connected components of the
+same colour take enough squared-radius equalities to connect them,
+using \eqref{eq:radius} cross-multiplied. In these coordinates
+$d_{ij}=(z_i-z_j)(w_i-w_j)$ and $-2i\Delta_{ijk}$ equals
+$(z_j-z_i)(w_k-w_i)-(w_j-w_i)(z_k-z_i)$. The constant in the squared
+area cancels on comparing two radii.
+
+Successively saturate the ideal by the nonconstant pair differences in
+$z$ and $w$, the triangle determinants, and the four-point determinants
+with rows $(z_iw_i,z_i,w_i,1)$. Each factor is nonzero at every
+admissible real configuration. Saturation thus preserves every point
+that could realize the word. Singular's standard basis reduces $1$ to
+zero in 35 of the 36 saturated ideals. This includes all seven patterns
+previously tested only in finite characteristic. The four-radius example
+gives a positive control: its normalized coordinates satisfy the resulting
+ideal and every guard stays nonzero.
+
+This calculation was an independent check of an elimination in the
+$t_{ij}$ by SymPy. The latter solved monomial equations for variables with
+unit exponent, branched over both signs of a square root of unity, and
+used coordinate consistency and the remaining radius equalities. On a
+linear pivot $Av+B=0$ it retained the exceptional $A=B=0$ branch
+whenever necessary. Both computations leave the word
+$\mathtt{0011221220}$. In the six point-coordinate indeterminates its
+saturated ideal has dimension one. A real argument is needed.
+
+\subsection{The exceptional word} We give sallerk's obstruction
+\cite[\S5c]{saller} since this is where the real plane enters the
+five-point proof. Relabel the classes as
+\[
+ \{012,013,024,034\},\quad\{014,123,234\},\quad\{023,124,134\}.
+\]
+Put $P_0=0$ and scale the first radius to one. The centres $o_j=e^{i\theta_j}$
+of its four circles, taken in the displayed order, are distinct: otherwise
+four points lie on one circle. Two unit circles through zero with centres
+$o_i,o_j$ and a second intersection have that intersection at $o_i+o_j$.
+Antipodal centres would give tangency at zero. Thus the other four points
+in order are $o_1+o_2,o_1+o_3,o_2+o_4,o_3+o_4$.
+
+Let $A,B,C$ be the cosines of half the following three differences:
+\[
+ \theta_3+\theta_4-\theta_1-\theta_2,\quad
+ \theta_2+\theta_4-\theta_1-\theta_3,\quad
+ \theta_1+\theta_4-\theta_2-\theta_3 .
+\]
+The squared lengths of $14$ and $23$ are respectively
+$D_\pm=4(1-AB)\pm4C(B-A)$. The sine rule gives
+\[
+ \frac{D_+}{4R_{014}^2}=1-A^2,\quad
+ \frac{D_-}{4R_{023}^2}=1-B^2,\quad
+ \frac{D_-}{4R_{123}^2}=\frac{D_+}{4R_{124}^2}=1-C^2.
+\]
+The two diagonals have positive length and triangles $014$ and $023$ have
+finite circumradii, so $|A|,|B|<1$. Also $A-B$ is the product of $-2$ and
+the sines of $(\theta_4-\theta_1)/2$ and $(\theta_3-\theta_2)/2$.
+Neither sine vanishes. The last two colours now force
+\[
+ E_1=D_+(1-C^2)-D_-(1-A^2)=0,\qquad
+ E_2=D_-(1-C^2)-D_+(1-B^2)=0.
+\]
+Put $G_1=(E_1+E_2)/4$ and $G_2=(E_1-E_2)/(4(B-A))$.
+As a polynomial in $C$, $G_2$ has leading coefficient $-2$.
+With $p=(A-B)^2$, $q=(A+B)^2$ and $u=4-q$, elimination gives
+\[
+\begin{split}
+ 2\Res_C(G_1,G_2)={}&-(A^2-1)(B^2-1)(AB-1)\\
+ &{}\cdot(64p+3qu^2+4p^3+11p^2q+32p^2+2pqu).
+\end{split}
+\]
+The last factor is positive since $p>0$ and $q,u\ge0$. The others
+are nonzero. This contradicts the common root $C$. The trigonometric
+identities can be checked by Laurent expansion in $e^{i\theta_j/2}$.
+The independent check reduced the corresponding real polynomials modulo
+the four unit-circle equations. This completes the proof for five points.
+
+\section{Six points cannot have four radii}\label{sec:six}
+Suppose six points determine at most four radii. Every five-point subset
+uses all four by Section~\ref{sec:five}. Order the colours by increasing
+radius. Thus all six deletions use the same names, even when two deletions
+have different patterns of repetition. We first make a list that contains
+every possible ordered deletion.
+
+\subsection{Unordered five-point patterns}
+Besides the two-circle rule for a fixed chord, three restrictions
+shorten the list. First, a colour occurs at most four times. Indeed,
+Harborth and Mengersen \cite{hm} proved that five points determine at
+most four distinct congruent three-point circles. Our triples have
+distinct circles by admissibility.
+
+Second, three equal radii among the four triples on four points force the
+fourth radius to agree \cite{saller}. Write the first triangle as unit
+vectors $A,B,C$ about its circumcentre. The circles of the same radius
+on $AB$ and $AC$ through the fourth point must have centres $A+B$ and
+$A+C$. Neither chord can be a diameter, since it must support a second
+circle. The two circles through $A$ have their second intersection at
+$D=A+B+C$ if it is distinct from $A$; tangency gives no fourth point.
+Now $B,C,D$ have distance one from $B+C$.
+
+Third, suppose four equal-radius triples all contain a vertex $v$.
+The four pairs they cut out on the other vertices form a four-cycle,
+since the degree at each vertex is at most two. Translate $v$ to zero.
+If $o_1,\ldots,o_4$ are the centres of the four circles in cyclic order,
+the vertices around the cycle are the four successive sums
+$o_i+o_{i+1}$, with indices taken modulo four. Opposite sums have the
+same midpoint. In the resulting parallelogram, each of the two diagonals
+splits the parallelogram into congruent triangles, yielding two required
+colour equalities \cite{saller}.
+
+Generate partitions by allowing at each successive triple either an
+already used colour or the next unused one. Apply the restrictions above
+and identify words under the $5!$ vertex permutations. There are 99
+four-colour representatives. The same algorithm gives 212, 168 and 62
+with five, six and seven colours respectively. An independently written
+enumerator agreed on the sets of representatives.
+
+\subsection{Which orders can a pattern have?}
+The following relaxation uses Boolean variables for signs and real
+variables in rational linear equations and inequalities. It can express
+enough information about sides and angles without solving for any point
+coordinates. Normalize $d_{01}=1$ and fix $O(0,1,2)>0$ by reflection,
+where $O(i,j,k)=\sgn\Delta_{ijk}$. For each colour $c$ introduce its
+squared radius $r_c$ in the prescribed strict order. Require $d_{ij}>0$
+and $d_{ij}\le4r_c$ on each chord of a triangle of colour $c$.
+
+\smallskip\noindent\emph{Determinant signs.}
+Lift a finite point to $(x,y,x^2+y^2,1)$ and add $N=(0,0,1,0)$.
+Use brackets for four-row determinants and $I$ for their signs, so that
+$I(i,j,k,N)=-O(i,j,k)$. All are nonzero and alternating. For five
+rows the signs of their alternating four-row minors split two against
+three. To see this, apply the invertible map
+$(x,y,z,w)\mapsto(2x,2y,z-w,z+w)$. Division by the positive last
+coordinate gives points on the unit sphere. All five are extreme, so
+their affine dependence cannot put a single point on one side. Also,
+for any six distinct indices the three terms of
+\[
+ [abij][abkl]-[abik][abjl]+[abil][abjk]=0
+\]
+have both signs. These two tests use signs only.
+
+To couple the signs to radius order, use a direct isometry to place $P_i=(0,0)$ and $P_j=(L,0)$ with $L>0$.
+The centre of $ijk$ is $(L/2,t_k)$ with
+$t_k=(x_k^2+y_k^2-Lx_k)/(2y_k)$. Then
+\[
+ [ijkl]=2Ly_ky_l(t_k-t_l),\qquad
+ q_k:=d_{ik}+d_{jk}-d_{ij}=4y_kt_k .
+\]
+If $R_{ijk}\ge R_{ijl}$, then $|t_k|\ge|t_l|$ and $t_k\ne t_l$.
+Consequently $q_k\ne0$ and
+\begin{equation}\label{eq:sign}
+ I(i,j,k,l)=O(i,j,l)\sgn q_k.
+\end{equation}
+At a tie the test applies in both directions. This derives the sign
+convention directly from a horizontal chord.
+
+\smallskip\noindent\emph{Angles.}
+For a chord $e$ of a triangle with radius $\sqrt{r_c}$ use the variable
+\[
+ a_{e,c}=\pi^{-1}\arcsin\bigl(\sqrt{d_e}/(2\sqrt{r_c})\bigr).
+\]
+Only consequences of this definition are imposed on the solver.
+The opposite angle, measured in units of $\pi$, is $a_{e,c}$ for
+$q_k\ge0$ and $1-a_{e,c}$ otherwise, with $0<a_{e,c}\le1/2$.
+The three angles of a triangle sum to one. For three rays from a common
+point, take the smaller angles $A,B,C$ between consecutive pairs.
+If all three directed turns have the same sign then $A+B+C=2$.
+If only the last sign differs then $A+B=C$, with the other cases given
+by cyclic permutation. Indeed the three signed turns sum to zero
+modulo two; their individual magnitudes are strictly between zero and one.
+
+For fixed $e$, $a_{e,c}$ decreases strictly as $r_c$ increases. For fixed
+$c$ its order, including ties, is exactly that of chord length.
+If $r_c<r_d$, the difference $a_{e,c}-a_{e,d}$ increases strictly with
+chord length wherever both terms exist. For length $l$ the derivative,
+apart from the factor $1/\pi$, is
+$(4r_c-l^2)^{-1/2}-(4r_d-l^2)^{-1/2}>0$, and continuity covers the
+diametral endpoint. These are comparisons of linear expressions in the
+variables of the relaxation.
+
+The implementation \file{angles.py} iterates over unordered pairs of
+chord--colour entries. In the fixed-order case it adds the difference
+comparison only when its first entry has the lower colour rank and both
+crossed entries exist. The iteration order can omit a valid comparison.
+This enlarges the list of possible words. The independent implementation
+imposed the difference test for both orderings of the entries.
+
+\subsection{Joining the deletions}
+For the 99 representatives try all $24$ orders. Z3 and cvc5 each
+returned infeasible on 2,330 of the 2,376 primary inputs. Relabelling
+the vertices of the other 46 gives 4,140 labelled five-point words.
+Take words on $01234$ and $01235$ agreeing on the four triples in
+$0123$. This gives 125,820 ordered pairs. For each such pair only the
+four triples $i45$, $0\le i\le3$, lack colours. Use a bit for each of
+the $4^4$ assignments to them. Intersect this set with the permitted
+words on each remaining deletion. The numbers of base pairs with
+a nonempty intersection are
+\[
+ 125820\ \longrightarrow\ 32550\ \longrightarrow\ 3766\
+ \longrightarrow\ 30\ \longrightarrow\ 0 .
+\]
+Every six-point realization supplies both base words and one of those
+assignments. This proves $h(6)\ge5$. In the independent encoding both
+solvers retained only 44 orders. A separate backtracking search gave
+zero completions on the list of 44 and again on the original 46.
+
+\section{Seven points cannot have seven radii}\label{sec:seven}
+Allow seven ranks. Every five-point restriction uses between four and
+seven, and every six-point restriction uses at least five. In the
+following counts the word representing a seven-point assignment lists
+the ranks of its 35 triples in lexicographic order.
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+Necessary condition imposed&Words left\\
+\midrule
+All five-point restrictions have an allowed order&2,578,120\\
+Their orientation and circle signs agree&105,213\\
+Fixed-sign angle and side comparisons&849\\
+Full linear relaxation&7\\
+Hyperbola or edge-direction equations&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Completeness of the first two reductions}
+The five-point tables give the following numbers before the unused
+ranks of the seven-colour palette are inserted.
+\[
+\begin{array}{c|rrrr}
+ \text{colours in restriction}&4&5&6&7\\
+ \text{partitions}&99&212&168&62\\
+ \text{listed orders, summed over partitions}&46&1119&9231&35242
+\end{array}
+\]
+For each partition on five or more colours, one cvc5 query asks for a
+solution of the relaxation having \emph{none} of the listed orders. All
+442 queries were infeasible. For four colours every order was tested
+directly. Thus the lists cover all geometric orders, including any left
+undecided when the lists were first made.
+
+Embed each listed order into the global palette by each increasing
+injection. This gives 124,968 distinct ranked local words before
+permuting their vertices. Extend colours one triple at a time, in order
+of increasing largest vertex, then middle vertex, then smallest vertex.
+For each five-set store the prefixes of its allowed words, including
+all vertex labellings. Reject a prefix as soon as it is absent from
+one of these lists. At five, six and seven vertices it suffices to
+retain the least vertex labelling in this colexicographic traversal order. The
+archived tables and the list of seven final words write each such
+representative in lexicographic triple order. Indeed a
+permutation improving an initial block of vertices extends by the
+identity and improves the whole word. Every six-set must have at least
+five colours. Sixteen disjoint parts cover 100,881 five-vertex seeds,
+giving 22,735,654 canonical six-vertex prefixes and 2,578,120 final
+words. An independent C++ enumeration reproduced these counts. With
+a palette of six, the corresponding counts at six and seven vertices
+are 143,772 and 26. Both solvers rejected all 26. Increasing injections
+cover configurations that use fewer colours than the available palette.
+
+A five-point sign assignment specifies ten orientations and five
+incircle signs. For each of the $45,638$ local partition--order pairs,
+enumerate possible sign assignments in the five-point relaxation, up to
+the global reflection. For 45,453 pairs the resulting lists are complete
+and contain 103,577 masks in total. For each complete list cvc5 excluded
+a solution outside it. For each of the other 185 pairs allow all signs.
+In transporting these masks to a five-subset one must account for the
+parity of the vertex permutation on each triple and quadruple and allow
+the global reflection.
+
+On seven vertices there are 35 orientation signs and 35 incircle signs.
+Join the lists from the $\binom75=21$ five-sets by requiring identical
+values on common signs. A partial assignment records both which signs
+are fixed and their values. A word with no consistent assignment is
+excluded. If more than 32 assignments survive, the code admits all
+signs for that word. The independent join recovered precisely the
+same 105,213 words and allowed masks. As a positive control the join
+was also tested on the eight-radius example: the actual signs survived
+in all 1,680 distinct words obtained from its $7!$ vertex labellings.
+
+\subsection{Linear feasibility on seven vertices}
+First impose the triangle and three-ray equations, the determined
+Grassmann--Pl\"ucker signs, and \eqref{eq:sign} wherever its signs are
+available. For a fixed chord the acute representative at the larger
+radius is strictly less than both the angle at the smaller radius
+and its supplement. At a radius tie the acute representatives agree when
+both signs are determined. When the angle at $k$ is determined to be acute or obtuse, the test
+imposes $d_{ik}+d_{jk}>d_{ij}$ or $d_{ik}+d_{jk}<d_{ij}$, respectively,
+according to the sign of $q_k$.
+This inexpensive test excluded 104,364 words in
+two implementations (Z3 and cvc5). Next impose the full system from
+Section~\ref{sec:six} for each allowed mask of each of the 849 survivors.
+A word is excluded only if every mask is impossible. The first Z3 and
+cvc5 passes excluded 806 and 840 words respectively. Retrying the
+38 one-sided exclusions with the other solver made the two exclusion
+sets agree on 842 words. An unknown decision never counts as infeasible.
+
+The independent recheck used cvc5 on all 45,453 restricted five-point
+lists and on all 104,364 first-pass exclusions. Four first-pass words
+had an immediate contradictory sign; the other cases used exact linear
+arithmetic. Both engines were used on a 2,004-word first-pass sample
+and on all 842 full-system exclusions. The remaining seven words are
+listed below. We give the geometry behind their certificates because
+feasibility of the linear relaxation alone would not decide them.
+
+\subsection{Five words with a transposition}
+Suppose interchanging vertices $a,b$ preserves every triple's colour.
+For any other vertices $j,k$, apply \eqref{eq:reflect} to the common
+chord $jk$. It gives $t_{ja}t_{jb}=t_{ka}t_{kb}$. Thus
+$(z-z_a)(z-z_b)$ has constant argument modulo $\pi$ at all the other
+vertices. The zero set of
+$\operatorname{Im}(e^{-i\phi}(z-z_a)(z-z_b))$ also contains $a,b$.
+It is a rectangular hyperbola centred at their midpoint or a pair of
+perpendicular lines. The latter can hold at most four admissible points.
+Five points with no three collinear determine a unique conic, so every
+such transposition has the same centre.
+
+After a similarity write the hyperbola as $(t,1/t)$. Group a vertex
+with its opposite if present, and write $s_i>0$ for the absolute parameter
+in group $i$. The groups can be read off from the word: equal absolute
+parameters give a colour-preserving transposition by \eqref{eq:hyp},
+and every such transposition exchanges opposite parameters.
+Set $v_i=\log s_i$ and
+\[
+ F_{ij}=s_i s_j+(s_i s_j)^{-1},\qquad L_{ij}=\log F_{ij}.
+\]
+For a triple with group indices $i,j,k$, formula \eqref{eq:hyp} becomes
+$4R^2=F_{ij}F_{ik}F_{jk}$, including repeated group indices. Also $F$ is
+the Gram matrix of the vectors $(s_i,1/s_i)$. It has rank two and all
+principal two-row minors for distinct groups are positive.
+
+\begin{center}
+\small
+\begin{tabular}{cll}
+\toprule
+ &Ranked word&Exclusion\\
+\midrule
+1&\texttt{00112122322334412232233443344554556}&principal minor\\
+2&\texttt{00133451151122645115112266223353354}&ordered products\\
+3&\texttt{00144351151122635115112266223353354}&ordered products\\
+4&\texttt{01122112223333422333444453444455566}&mixed minor\\
+5&\texttt{00133341141122634114112266223353354}&resultants\\
+6&\texttt{01234234545666534565666546655434321}&edge directions\\
+7&\texttt{01235234645665434565656436645324210}&edge directions\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For words 1 and 4 take logarithms of the equal products. Normalize
+$F_{00}=1$ by a common scale, which preserves equal products and ranks
+of minors. A rational nullspace basis for the linear equalities,
+with denominators cleared, parametrizes the positive $F_{ij}$ by Laurent
+monomials in positive $z_0,z_1,z_2$. This covers the whole solution
+space: the logarithms of the parameters run over all of $\R^3$.
+For word 1 the principal minor on $012$ factors, up to a nonzero
+monomial and multiplicities, into
+\[
+ z_0^5-z_1^4,\quad z_0^5+z_1^4,\quad z_0^{10}+z_1^8 .
+\]
+For word 4 use rows $012$ and columns $123$. The factors are
+$z_0z_2-z_1^2$, $z_0z_2+z_1^2$, $z_0^2z_2^2+z_1^4$.
+In each case the difference divides a principal two-row minor after
+monomial denominators are cleared; the sums are positive. The chosen
+three-row minor is therefore nonzero, contrary to rank two. The file
+\file{hyperbola-four.jsonl} supplies the exponent matrices; the verifier
+checks their ranks, the stated divisibilities and all factors by exact
+polynomial division.
+
+For words 2 and 3 the order of the products gives a shorter exclusion.
+Since $F_{ij}=2\cosh(v_i+v_j)$, its order is that of $|v_i+v_j|$.
+Moreover
+\[
+ \sgn(F_{ij}F_{kl}-F_{il}F_{kj})
+     =\sgn\big((s_i-s_k)(s_j-s_l)\big)\qquad(i\ne k,\ j\ne l).
+\]
+Indeed the determinant on the left is the product of the two oriented
+area determinants of the corresponding pairs of Gram vectors.
+Clearing positive denominators in these determinants gives the stated sign.
+Since $v_i=\log s_i$, $\sgn(s_i-s_k)=\sgn(v_i-v_k)$.
+Taking logarithms converts $F_{ij}F_{kl}\gtrless F_{il}F_{kj}$ into
+$L_{ij}+L_{kl}\gtrless L_{il}+L_{kj}$. Impose these
+comparisons, the comparisons with $|v_i+v_j|$, distinctness of the
+$v_i$, and the equalities and strict orders of the triple sums
+$L_{ij}+L_{ik}+L_{jk}$. For each of the two specified words both Z3
+and cvc5 return infeasible. The independent check rebuilt these
+conditions. Thus these two exclusions use the real ordering as well
+as the radius equations.
+
+For word 5 the group labels in vertex order are $0,0,1,1,2,3,3$.
+Divide $F$ by $F_{01}$, put $A=F_{00}$ in these units and
+$m=F_{02}/F_{03}$. The equal products give
+\[
+ F=\begin{pmatrix}
+ A&1&m/A^2&1/A^2\\
+ 1&A^{-3}&1/(Am^5)&m^2/A\\
+ m/A^2&1/(Am^5)&T&m^3/A\\
+ 1/A^2&m^2/A&m^3/A&1/(Am^{10})
+ \end{pmatrix}.
+\]
+Substitution verifies the products; fixing the scale and $A,m,T$ gives
+rank ten for the equations and prescriptions on the ten logarithmic
+entries. Thus the displayed form loses no positive solution.
+The products for colours $1,2,3$ respectively are
+$m^2/A^3,m^4/A^5,1/A^3$. Hence $x=A^2$, $y=m^2$ satisfy
+$0<y^2<x<y<1$. Rank two gives two equations from the minors on
+$(013,013)$ and $(012,013)$:
+\[
+ \begin{aligned}
+ p&=x^2(1-x)-y^5+2x^2y^6-x^3y^7=0,\\
+ q&=x^2(2-x)y^4-y^3-x^3y+x^2=0.
+ \end{aligned}
+\]
+There are two more equations because the four Gram vectors lie on
+the same rectangular hyperbola, even after a common scaling. A
+traceless symmetric quadratic form takes value one on each vector
+(a multiple of the product of its two coordinates). In the basis of
+the first two vectors its matrix has diagonal entries one. With
+$u=F_{00},v=F_{11},w=F_{01}$ the off-diagonal entry is $(u+v)/(2w)$,
+since the trace against the inverse Gram matrix is zero. Put $D=uv-w^2$,
+$P_j=vF_{0j}-wF_{1j}$ and $Q_j=uF_{1j}-wF_{0j}$. The coordinates
+of vector $j$ in that basis are $(P_j,Q_j)/D$. Thus
+\[
+ w(P_j^2+Q_j^2-D^2)+(u+v)P_jQ_j=0\qquad(j=2,3).
+\]
+Substitute the displayed matrix and clear the positive denominators to
+obtain $H_2(x,y)$ and $H_3(x,y)$. Exact elimination in SymPy gives
+\[
+ \gcd\bigl(\Res_x(p,q),\Res_x(q,H_2),\Res_x(q,H_3)\bigr)
+ \doteq y^2(y-1)^5 ,
+\]
+where $\doteq$ means equality up to a nonzero rational constant. Any common solution would give a root in $(0,1)$.
+The independent check recovered the matrix and the same gcd from the
+word.
+
+\subsection{Two words without a transposition}
+For words 6 and 7 return to \eqref{eq:reflect}, normalizing $t_{01}=1$.
+There is also a polynomial condition on every quadruple $i,j,k,l$.
+In coordinates sending $i,j$ to $0,1$, the equations for the lines
+$ik$ and $jk$ give $Z_k=(t_{ij}-t_{jk})/(t_{ik}-t_{jk})$.
+Substitution for $Z_k,Z_l$ into the equation of the line $kl$ gives
+\[
+ (t_{ik}-t_{kl})(t_{ij}-t_{jk})(t_{il}-t_{jl})
+ =(t_{il}-t_{kl})(t_{ij}-t_{jl})(t_{ik}-t_{jk}).
+\]
+Every direction difference in a denominator compares lines through
+one vertex. Noncollinearity makes it nonzero.
+
+Use the common-chord binomials to eliminate Laurent variables by
+unit-exponent pivots. If a monomial squared is one, retain both signs.
+Any change of exponent basis has integral entries and determinant
+$\pm1$, so it is invertible on nonzero variables. Remove only factors
+known to be nonzero (variables, incident-direction differences, or
+the nonconcyclicity factors from Section~\ref{sec:five}), and replace
+repeated factors by their squarefree products. The remaining branches,
+two per word, have five variables and 35 equations each. Singular
+reduces $1$ to zero in all four ideals after saturation by the nonzero
+factors. The archive includes the four Singular inputs. A second
+implementation used a different exponent reduction and obtained the
+unit ideal on every branch, with the edge identities also tested on the
+exact seven-point example. This excludes the last two words. Together
+with the construction it proves Theorem~\ref{thm}.
+
+\section{What the finite bounds imply}\label{sec:growth}
+Deleting points shows that $h(n)$ is nondecreasing. In particular the
+seven-point theorem and sallerk's eight-point lattice example give
+$8\le h(8)\le16$.
+
+For the first bound in \eqref{eq:growth}, fix a radius $r$ and draw the
+circles of radius $r$ centred at the $n$ points. A triangle of radius $r$
+gives a point common to exactly three circles, its circumcentre.
+It uses three of the $2\binom n2$ possible pairwise intersections,
+counted with the pair that supplies them. If a pair is disjoint or
+tangent, it already supplies fewer than two distinct intersections.
+Otherwise every pair intersects twice. For $n\ge5$ Pinchasi's theorem,
+after scaling to unit radius, supplies a point on exactly two circles
+\cite{pin}. That intersection is unused by triangles. Thus each radius
+occurs strictly fewer than $n(n-1)/3$ times. Division into
+$\binom n3$ triangles gives $h(n)>(n-2)/2$, whence the stated floor.
+
+For the other bound one may use the following version of the projection
+argument \cite{korsky}. Lift the box $\{1,\ldots,L\}^m$ to the points
+$(v,|v|^2)$. Strict convexity rules out collinear triples. A generic
+linear projection to the plane preserves this and avoids concyclic
+quadruples. Indeed four affinely independent points can be sent to
+arbitrary targets up to translation. For a coplanar quadruple put the
+first three at $(0,0),(1,0),(0,1)$ in affine coordinates and the last
+at $(a,b)$, where $ab\ne0$. Concyclicity would impose
+$a(a-1)Q_{11}+2abQ_{12}+b(b-1)Q_{22}=0$ on the projected metric $Q=(Q_{rs})$, the Gram matrix of the projected
+images of the affine basis vectors $(1,0)$ and $(0,1)$.
+This is a proper condition. There are only finitely many conditions
+to avoid. A projected triangle is determined up to translation by two
+differences. There are at most $(2L)^{2m}(2mL^2+1)^2$ pairs of lifted
+differences. Choose $m=\lceil\sqrt{\log n}\rceil$ and
+$L=\lceil n^{1/m}\rceil$, then take any $n$ points.
+
+Two limitations of these arguments are worth recording. First, colour
+the triples of $\{1,\ldots,n\}$ by $i+j+k$. This uses only $3n-8$
+colours, with no repetition on a fixed pair. On any $k$-subset at
+least $3k-8$ colours occur: in increasing index order advance the last
+index from $3$ to $k$, then the middle from $2$ to $k-1$, then the
+first from $1$ to $k-2$. Thus the three local cardinality bounds of
+Theorem~\ref{thm} and the common-pair rule alone allow linear growth.
+
+Second, for an $n$-point source set $S\subset\R^d$ with no three collinear, the
+number of ordered translation classes of distinct triples is at least
+$(n-2)(|S-S|-1)$. For each nonzero difference fix one pair producing
+it and vary the third point. A homomorphism to the integers can be
+chosen injective on $S-S$: in an integer basis of the group generated
+by $S$, evaluate the coordinates as coefficients of a polynomial at
+a sufficiently large integer. The image is progression-free, since an
+equality of successive differences lifts to $S$. Ruzsa's difference-set
+bound \cite{ruz,schoen} and the bound on progression-free sets of Bloom
+and Sisask \cite{bs} therefore give at least
+$n^2\exp(c(\log n)^{1/9})$ ordered translation classes for some $c>0$
+and large $n$. Forgetting the order divides the count by at most six,
+so the same lower bound holds for unordered classes after decreasing $c$.
+Counting each such class separately cannot yield a
+quadratic upper bound. Distinct translation classes can give the same
+radius. The asymptotic order of $h(n)$ remains open.
+
+\section{Reproducibility}
+The accompanying \file{verification/README.md} gives commands and expected
+outputs. The \file{five/} directory contains the slope elimination, the
+real obstruction and the direct point-coordinate Singular computation.
+The \file{six-seven/} directory contains the enumerators, solver
+interfaces and decision tables. Its compressed table
+\file{seven-decisions.tsv.gz} records the masks and decisions for
+each of the 105,213 orientation-compatible words. The \file{independent/}
+directory includes independent witness, enumeration, sign-join, solver
+and final-case programs, with their archived results. The large
+lists of intermediate words are regenerated from the local tables.
+
+The recorded Linux runs used Python 3.11.2, SymPy 1.11.1, mpmath 1.2.1, Z3 4.8.12,
+cvc5 1.0.3, Singular 4.3.1p3, GCC 12.2 and fplll 5.4.4. The linear
+solvers used rational arithmetic. The five-point direct Singular run
+took about 54 seconds with 37 concurrent cases, including the positive
+control. In the independent parallel recheck on a 56-vCPU Linux host the 45,453 orientation
+coverage queries took 256 seconds and the 104,364 first-pass exclusions
+699 seconds with 52 workers. The independent exponent reduction and Singular calculation
+on word 7 took 102 seconds. These times are for different jobs.
+
+The checks rely on the translations of the geometric conditions into
+code, the enumerators, the compiler and arithmetic libraries, and the
+reported decisions of the solvers and computer algebra systems. The
+independent reimplementations test those translations, but a solver
+log is not a kernel-checked proof. There is no Lean proof of
+Theorem~\ref{thm}. The Formal Conjectures project gives a Lean statement
+of the growth problem \cite{lean}.
+
+\section*{Acknowledgements}
+The author thanks sallerk for the lattice configurations, the modular
+analysis of the five-point patterns, and the real obstruction in
+Section~\ref{sec:five}. He also thanks Thomas Bloom for maintaining the
+Erd\H{o}s Problems catalogue and the Formal Conjectures project for its
+statement of the problem.
+
+\section*{AI disclosure}
+Craig Vander Galien directed the work using Anthropic Claude for research
+coordination, OpenAI Codex for the computations, verification code and
+manuscript draft, and Google Gemini for independent reimplementations and
+review of the proofs and manuscript. The author takes responsibility for
+the results, code and presentation.
+
+\begin{thebibliography}{99}\raggedright
+\bibitem{bloom} T.~F. Bloom, \emph{Erd\H{o}s Problems},
+\url{https://www.erdosproblems.com/831} and
+\url{https://www.erdosproblems.com/827}.
+\bibitem{bs} T.~F. Bloom and O.~Sisask, \emph{An improvement to the
+Kelley--Meka bounds on three-term arithmetic progressions}, 2023,
+\href{https://arxiv.org/abs/2309.02353}{arXiv:2309.02353}.
+\bibitem{elekes} G.~Elekes, \emph{On the number of distinct radii of circles
+determined by triples and on parameters of other curves}, Studia Sci. Math.
+Hungar. \textbf{40} (2003), 195--203.
+\href{https://doi.org/10.1556/SSCMATH.40.2003.1-2.17}{doi:10.1556/SSCMATH.40.2003.1-2.17}.
+\bibitem{erd75} P.~Erd\H{o}s, \emph{Some problems on elementary geometry},
+Austral. Math. Soc. Gaz. \textbf{2} (1975), 2--3.
+\href{https://users.renyi.hu/~p_erdos/1975-41.pdf}{R\'enyi archive}.
+\bibitem{erd92} P.~Erd\H{o}s, \emph{Some unsolved problems in geometry,
+number theory and combinatorics}, Eureka \textbf{51} (March 1992), 44--48.
+\href{https://archive.org/details/eureka-51/page/46/mode/2up}{Digital archive}.
+\bibitem{lean} The Formal Conjectures Authors, \emph{Erd\H{o}s Problem 831},
+\url{https://github.com/google-deepmind/formal-conjectures/blob/28503fd490f4419ab2301b0503d9223ed764ef8a/FormalConjectures/ErdosProblems/831.lean}.
+\bibitem{hm} H.~Harborth and I.~Mengersen, \emph{Point sets with many
+unit circles}, Discrete Math. \textbf{60} (1986), 193--197.
+\href{https://doi.org/10.1016/0012-365X(86)90011-7}{doi:10.1016/0012-365X(86)90011-7}.
+\bibitem{korsky} SamKorsky, \emph{Comment on Problem 831},
+\url{https://www.erdosproblems.com/forum/thread/831#post-7017}.
+\bibitem{pin} R.~Pinchasi, \emph{Gallai--Sylvester theorem for pairwise
+intersecting unit circles}, Discrete Comput. Geom. \textbf{28} (2002),
+607--624. \href{https://doi.org/10.1007/s00454-002-2892-3}{doi:10.1007/s00454-002-2892-3}.
+\bibitem{ruz} I.~Z. Ruzsa, \emph{Arithmetical progressions and the number
+of sums}, Period. Math. Hungar. \textbf{25} (1992), 105--111.
+\href{https://doi.org/10.1007/BF02454387}{doi:10.1007/BF02454387}.
+\bibitem{saller} sallerk, \emph{Erdos \#831: how few distinct circumradii
+can $n$ points have?}
+\url{https://github.com/sallerk/erdos-notes/blob/91416d132a251a9eb76dc2a2e8cf58ab05829d53/p831/NOTE.md}
+and \url{https://www.erdosproblems.com/forum/thread/831#post-9068}.
+\bibitem{schoen} T.~Schoen,
+\emph{A note on sumsets of
+progression-free sets}, Ramanujan J. \textbf{68} (2025), article 23.
+\href{https://doi.org/10.1007/s11139-025-01157-9}{doi:10.1007/s11139-025-01157-9}.
+\end{thebibliography}
+\end{document}

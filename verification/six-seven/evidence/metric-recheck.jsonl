@@ -1,0 +1,38 @@
+{"word": "01235234666051345635221346533450266", "result": "EXCLUDED", "statuses": ["unsat"], "engine": "z3"}
+{"word": "01236234645051245636521346633450246", "result": "EXCLUDED", "statuses": ["unsat"], "engine": "z3"}
+{"word": "01235234666051345624221346433450566", "result": "EXCLUDED", "statuses": ["unsat"], "engine": "z3"}
+{"word": "01236156334644541264605242351346136", "result": "EXCLUDED", "statuses": ["unsat"], "engine": "z3"}
+{"word": "00166135663243056245133456344565412", "result": "EXCLUDED", "statuses": ["unsat"], "engine": "z3"}
+{"word": "01255213636446534625066156155044233", "result": "EXCLUDED", "statuses": ["unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat"], "engine": "z3"}
+{"word": "00123102423435626653455434563216650", "result": "EXCLUDED", "statuses": ["unsat", "unsat"], "engine": "z3"}
+{"word": "00123102423435626653455434564316650", "result": "EXCLUDED", "statuses": ["unsat", "unsat"], "engine": "z3"}
+{"word": "00123102423435626653455434564216650", "result": "EXCLUDED", "statuses": ["unsat", "unsat"], "engine": "z3"}
+{"word": "01235234646051245636521346633450246", "result": "EXCLUDED", "statuses": ["unsat"], "engine": "z3"}
+{"word": "01235234656051345625221346534450466", "result": "EXCLUDED", "statuses": ["unsat", "unsat"], "engine": "z3"}
+{"word": "00344123323355630110114451223343346", "result": "EXCLUDED", "statuses": ["unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat"], "engine": "z3"}
+{"word": "01356246663445245626233415122300456", "result": "EXCLUDED", "statuses": ["unsat"], "engine": "z3"}
+{"word": "01235234645051245636521346633450246", "result": "EXCLUDED", "statuses": ["unsat"], "engine": "z3"}
+{"word": "01225235663445634320566611655402343", "result": "EXCLUDED", "statuses": ["unsat"], "engine": "z3"}
+{"word": "00123102423445626653455434564316650", "result": "EXCLUDED", "statuses": ["unsat", "unsat"], "engine": "z3"}
+{"word": "01235234666051345624321346533450566", "result": "EXCLUDED", "statuses": ["unsat"], "engine": "z3"}
+{"word": "01235234666051345614321346533450566", "result": "EXCLUDED", "statuses": ["unsat"], "engine": "z3"}
+{"word": "00123102423445626653455424564316650", "result": "EXCLUDED", "statuses": ["unsat", "unsat"], "engine": "z3"}
+{"word": "00123102423445626653455424563216650", "result": "EXCLUDED", "statuses": ["unsat", "unsat"], "engine": "z3"}
+{"word": "00133341141122634114112265223353354", "result": "EXCLUDED", "statuses": ["unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat"], "engine": "z3"}
+{"word": "00123102423445626653455424564216650", "result": "EXCLUDED", "statuses": ["unsat", "unsat"], "engine": "z3"}
+{"word": "01235234666051345615221346433450566", "result": "EXCLUDED", "statuses": ["unsat"], "engine": "z3"}
+{"word": "00123102423445626653455434564326651", "result": "EXCLUDED", "statuses": ["unsat", "unsat"], "engine": "z3"}
+{"word": "00123102423435626653455424564316650", "result": "EXCLUDED", "statuses": ["unsat", "unsat"], "engine": "z3"}
+{"word": "01235234656051345625221346533450466", "result": "EXCLUDED", "statuses": ["unsat", "unsat"], "engine": "z3"}
+{"word": "00155351151122635115112266223353354", "result": "EXCLUDED", "statuses": ["unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat"], "engine": "z3"}
+{"word": "01236156234624531266604252350345126", "result": "EXCLUDED", "statuses": ["unsat"], "engine": "cvc5"}
+{"word": "01225235663445634320465611655402343", "result": "EXCLUDED", "statuses": ["unsat", "unsat"], "engine": "z3"}
+{"word": "00123102423435626653455434564326651", "result": "EXCLUDED", "statuses": ["unsat", "unsat"], "engine": "z3"}
+{"word": "00113344144152234414415225526336334", "result": "EXCLUDED", "statuses": ["unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat"], "engine": "z3"}
+{"word": "01236156234624541266604252350345126", "result": "EXCLUDED", "statuses": ["unsat"], "engine": "cvc5"}
+{"word": "00144451151122545115112256334424423", "result": "EXCLUDED", "statuses": ["unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat"], "engine": "z3"}
+{"word": "00155451151122645115112266223353354", "result": "EXCLUDED", "statuses": ["unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat"], "engine": "z3"}
+{"word": "00133351151122635115112266223353354", "result": "EXCLUDED", "statuses": ["unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat"], "engine": "z3"}
+{"word": "00144341141122634114112266223353354", "result": "EXCLUDED", "statuses": ["unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat"], "engine": "z3"}
+{"word": "00144451151122645115112266223353354", "result": "EXCLUDED", "statuses": ["unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat"], "engine": "z3"}
+{"word": "00155341141122634114112266223353354", "result": "EXCLUDED", "statuses": ["unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat", "unsat"], "engine": "z3"}

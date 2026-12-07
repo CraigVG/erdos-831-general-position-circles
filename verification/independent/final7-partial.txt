@@ -1,0 +1,13 @@
+[1/4] Independently checking all 5 hyperbola words...
+  00112122322334412232233443344554556: groups=(0, 0, 1, 1, 2, 2, 3), log={'z3': 'sat', 'cvc5': 'sat'}, gram=EXCLUDED_NONZERO_GRAM_MINOR, raw_singular=UNIT
+  00133451151122645115112266223353354: groups=(0, 0, 1, 1, 2, 3, 3), log={'z3': 'unsat', 'cvc5': 'unsat'}, gram=SKIPPED_NON_MINOR_CASE, raw_singular=UNIT
+  00144351151122635115112266223353354: groups=(0, 0, 1, 1, 2, 3, 3), log={'z3': 'unsat', 'cvc5': 'unsat'}, gram=SKIPPED_NON_MINOR_CASE, raw_singular=TIMEOUT
+  01122112223333422333444453444455566: groups=(0, 1, 1, 2, 2, 3, 3), log={'z3': 'sat', 'cvc5': 'sat'}, gram=EXCLUDED_NONZERO_GRAM_MINOR, raw_singular=TIMEOUT
+  00133341141122634114112266223353354: groups=(0, 0, 1, 1, 2, 3, 3), log={'z3': 'sat', 'cvc5': 'sat'}, gram=SKIPPED_NON_MINOR_CASE, raw_singular=TIMEOUT
+[2/4] Direct replay of Lane C's 4 archived .sing files...
+  01234234545666534565666546655434321-seed5-branch0.sing: UNIT
+  01234234545666534565666546655434321-seed5-branch1.sing: UNIT
+  01235234645665434565656436645324210-seed5-branch0.sing: UNIT
+  01235234645665434565656436645324210-seed5-branch1.sing: UNIT
+[3/4] Completely independent Singular proof (identity order, no fplll) of the 2 non-transposition words...
+  01234234545666534565666546655434321: [{'branch': 0, 'vars': 5, 'det_U': 1, 'equations': 35, 'guards': 121, 'result': 'UNIT'}, {'branch': 1, 'vars': 5, 'det_U': 1, 'equations': 35, 'guards': 117, 'result': 'UNIT'}]

@@ -1,0 +1,2 @@
+{"word": "01234234545666534565666546655434321", "permutation_seed": 5, "result": "EXCLUDED", "branches": [{"variables": 5, "equations": 35, "result": "UNIT"}, {"variables": 5, "equations": 35, "result": "UNIT"}]}
+{"word": "01235234645665434565656436645324210", "permutation_seed": 5, "result": "EXCLUDED", "branches": [{"variables": 5, "equations": 35, "result": "UNIT"}, {"variables": 5, "equations": 35, "result": "UNIT"}]}

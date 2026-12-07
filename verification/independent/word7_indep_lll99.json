@@ -1,0 +1,35 @@
+{
+  "word": "01235234645665434565656436645324210",
+  "perm_seed": 5,
+  "perm": [
+    6,
+    3,
+    1,
+    0,
+    5,
+    2,
+    4
+  ],
+  "perm_word": "56142536446520316355246463025644635",
+  "lll_delta": "99/100",
+  "no_fplll": true,
+  "elapsed_sec": 102.11,
+  "branches": [
+    {
+      "branch": 0,
+      "vars": 5,
+      "det_U": -1,
+      "equations": 35,
+      "guards": 130,
+      "result": "UNIT"
+    },
+    {
+      "branch": 1,
+      "vars": 5,
+      "det_U": -1,
+      "equations": 35,
+      "guards": 127,
+      "result": "UNIT"
+    }
+  ]
+}
