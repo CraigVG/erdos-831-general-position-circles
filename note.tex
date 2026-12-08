@@ -14,7 +14,7 @@
 \author{Craig Vander Galien}
 \address{Independent researcher, Chicago, Illinois, USA}
 \thanks{ORCID \href{https://orcid.org/0009-0002-7714-2210}{0009-0002-7714-2210}.}
-\date{Version 1.0.1, 7 December 2026}
+\date{Version 1.0.2, 7 December 2026}
 \begin{document}
 \makeatletter
 \let\originalauthors\@setauthors
@@ -31,7 +31,9 @@ enumerate possible assignments of radii to triples. Equalities on a common
 chord suffice for much of the five-point calculation. For seven points,
 five-point radius orders and determinant signs, followed by seven-point
 linear relaxations, reduce the enumeration to seven cases. Exact hyperbola
-order comparisons or algebraic arguments exclude these cases.
+order comparisons or algebraic arguments exclude these cases. The five-
+and six-point equalities have been kernel-checked in Lean~4; the
+seven-point equality is not yet formalized.
 \end{abstract}
 \maketitle
 
@@ -732,6 +734,22 @@ Counting each such class separately cannot yield a
 quadratic upper bound. Distinct translation classes can give the same
 radius. The asymptotic order of $h(n)$ remains open.
 
+Two concurrent items on Problem~831 appeared shortly before the initial
+release (7 December 2026) of this preprint and address complementary
+questions without determining $h(5)$, $h(6)$, or $h(7)$. On 2 December
+2026, Yi~Yu posted a preprint \cite{yu} (AI-produced, not peer-reviewed)
+whose main theorem states that any $m\ge3$ finite vertices selected from
+a real projective image of a regular polygon determine at least $cm^3$
+distinct circumradii for an absolute constant $c>0$, provided the image
+of the circumcircle is not a Euclidean circle; in particular, such
+configurations cannot improve the trivial cubic upper bound for $h(n)$.
+On 3 December 2026, an open proposal in the \texttt{goldbach-proofs}
+repository \cite{goldbach7871} formulated a Lean target combining the
+bounds $(n-2)/2\le h(n)\le n^2\exp(C\sqrt{\log n})$ (via the box-lift
+projection), the values $h(3)=h(4)=1$, and a rational algebraic and
+real-Nullstellensatz certificate characterization of $h(n)$ for each
+finite $n$.
+
 \section{Reproducibility}
 The accompanying \file{verification/README.md} gives commands and expected
 outputs. The \file{five/} directory contains the slope elimination, the
@@ -753,13 +771,23 @@ coverage queries took 256 seconds and the 104,364 first-pass exclusions
 699 seconds with 52 workers. The independent exponent reduction and Singular calculation
 on word 7 took 102 seconds. These times are for different jobs.
 
-The checks rely on the translations of the geometric conditions into
-code, the enumerators, the compiler and arithmetic libraries, and the
-reported decisions of the solvers and computer algebra systems. The
-independent reimplementations test those translations, but a solver
-log is not a kernel-checked proof. There is no Lean proof of
-Theorem~\ref{thm}. The Formal Conjectures project gives a Lean statement
-of the growth problem \cite{lean}.
+The checks in the verification bundle rely on the translations of the
+geometric conditions into code, the enumerators, the compiler and
+arithmetic libraries, and the reported decisions of the solvers and
+computer algebra systems. The independent reimplementations test those
+translations, but a solver log is not a kernel-checked proof.
+
+Two of the three equalities in Theorem~\ref{thm}, $h(5)=4$ and $h(6)=5$,
+have been kernel-checked in Lean~4 (v4.35.0) against the Formal
+Conjectures definition \cite{lean} in a companion repository
+\cite{leanproof} (commit
+\nolinkurl{c06dd958237375f1b2ee9cc3aee79afba28980da}). The declarations
+\file{Erdos831.h_five} and \file{Erdos831.h_six} depend only on the
+standard axioms \file{propext}, \file{Classical.choice}, and
+\file{Quot.sound}, with no \file{sorry} or \file{native_decide}. The
+$h(5)=4$ formalization has been submitted to the Palomar registry
+(registration pending). The equality $h(7)=8$ is not yet formalized, so
+the seven-point lower bound still rests on the verification bundle above.
 
 \section*{Acknowledgements}
 We thank sallerk for the lattice configurations, the modular
@@ -778,6 +806,10 @@ The mathematics, computations, verification code and text of this paper were pro
 \bibitem{bs} T.~F. Bloom and O.~Sisask, \emph{An improvement to the
 Kelley--Meka bounds on three-term arithmetic progressions}, 2023,
 \href{https://arxiv.org/abs/2309.02353}{arXiv:2309.02353}.
+\bibitem{goldbach7871} CGandGameEngineLearner, \emph{Answer proposal for
+L-erdos-p831}, GitHub repository \texttt{goldbach-proofs}, issue \#7871,
+3 December 2026,
+\url{https://github.com/CGandGameEngineLearner/goldbach-proofs/issues/7871}.
 \bibitem{elekes} G.~Elekes, \emph{On the number of distinct radii of circles
 determined by triples and on parameters of other curves}, Studia Sci. Math.
 Hungar. \textbf{40} (2003), 195--203.
@@ -809,5 +841,12 @@ and \url{https://www.erdosproblems.com/forum/thread/831#post-9068}.
 \emph{A note on sumsets of
 progression-free sets}, Ramanujan J. \textbf{68} (2025), article 23.
 \href{https://doi.org/10.1007/s11139-025-01157-9}{doi:10.1007/s11139-025-01157-9}.
+\bibitem{leanproof} C.~Vander Galien, \emph{Lean~4 formalization of small
+values for Erd\H{o}s Problem 831}, GitHub repository, commit
+\nolinkurl{c06dd958237375f1b2ee9cc3aee79afba28980da}, 7 December 2026,
+\url{https://github.com/CraigVG/erdos-831-lean}.
+\bibitem{yu} Y.~Yu, \emph{Erd\H{o}s Problem 831: A Cubic Circumradius
+Bound for Projective Images of Regular Polygons}, preprint, 2 December
+2026, \href{https://doi.org/10.5281/zenodo.24738671}{doi:10.5281/zenodo.24738671}.
 \end{thebibliography}
 \end{document}
