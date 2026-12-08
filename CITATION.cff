@@ -11,8 +11,8 @@ authors:
     given-names: "Craig"
     affiliation: "Independent researcher"
     orcid: "https://orcid.org/0009-0002-7714-2210"
-version: "1.0.2"
-date-released: "2026-12-07"
+version: "1.0.3"
+date-released: "2026-12-08"
 repository-code: "https://github.com/CraigVG/erdos-831-general-position-circles"
 license: MIT
 doi: "10.5281/zenodo.24939293"
@@ -24,5 +24,5 @@ preferred-citation:
       given-names: "Craig"
       orcid: "https://orcid.org/0009-0002-7714-2210"
   year: 2026
-  version: "1.0.2"
+  version: "1.0.3"
   doi: "10.5281/zenodo.24939293"

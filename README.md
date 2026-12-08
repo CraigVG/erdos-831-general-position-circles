@@ -8,11 +8,11 @@ For a set of points in the plane with no three collinear and no four concyclic, 
 
 Sallerk supplied the five-point construction, narrowed the five-point search to seven outstanding cases, and gave the exceptional real obstruction. The preprint describes the new finite determinations and credits that earlier work. [Problem and discussion](https://www.erdosproblems.com/831)
 
-The equalities h(5) = 4 and h(6) = 5 have been kernel-checked in Lean 4 against the Formal Conjectures definition in [CraigVG/erdos-831-lean](https://github.com/CraigVG/erdos-831-lean) (commit `c06dd958237375f1b2ee9cc3aee79afba28980da`); h(7) = 8 is not yet formalized.
+The equalities h(5) = 4 and h(6) = 5 have been kernel-checked in Lean 4 against the Formal Conjectures definition in [CraigVG/erdos-831-lean](https://github.com/CraigVG/erdos-831-lean) (commit `c06dd958237375f1b2ee9cc3aee79afba28980da`); h(7) = 8 is not yet formalized. The h(5) = 4 formalization is registered in the Palomar registry as [PALOMAR-2026-12-08-000030](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000030).
 
 [Read the preprint (PDF)](note.pdf) · [Verification instructions and dependencies](verification/README.md)
 
-Cite v1.0.2 using the [concept DOI 10.5281/zenodo.24939293](https://doi.org/10.5281/zenodo.24939293).
+Cite v1.0.3 using the [concept DOI 10.5281/zenodo.24939293](https://doi.org/10.5281/zenodo.24939293).
 
 ## Reproduce the short check
 
